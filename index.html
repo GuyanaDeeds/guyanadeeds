@@ -103,6 +103,12 @@
   .dg-form input[type=email]{flex:1; font:inherit; font-size:16px; padding:11px 13px; border:1px solid #9AA7B4; border-radius:3px;}
   .dg-form .btn{margin:0; white-space:nowrap; border:none; cursor:pointer; font-size:16px;}
   .dg-note{font-size:12.5px; color:var(--muted); margin-top:10px;}
+  .sponsor{background:#FFFDF6; border:1px solid var(--gold); padding:18px 22px 20px; margin:26px 0 4px;}
+  .sponsor .eyebrow{font-size:11px; letter-spacing:.28em; color:#9A8C5A; text-transform:uppercase; margin-bottom:12px;}
+  .sponsor .row{display:flex; gap:22px; align-items:center;}
+  .sponsor img.cover{width:104px; height:156px; object-fit:cover; border:1px solid #D8D2C0; flex:0 0 auto; margin:0;}
+  .sponsor h3{margin:0 0 8px; font-size:24px; color:var(--navy);}
+  .sponsor p{margin:0 0 14px; font-size:16px; line-height:1.5;}
 
   /* Phone layout — placed last so every rule wins over the base styles */
   @media(max-width:640px){
@@ -126,6 +132,8 @@
     .ns-form{flex-direction:column;}
     .ns-form .btn{width:100%;}
     .dg-form{flex-direction:column;}
+    .sponsor .row{flex-direction:column; text-align:center;}
+    .sponsor img.cover{margin:0 auto;}
   }
 </style>
 </head>
@@ -242,6 +250,18 @@
     who owns the house back home.</p>
     <p>Next Issue: <b>Vol. 1 · No. 1</b>, for the Gazette of Saturday, 2 January 2027.</p>
     <a class="btn" href="http://guyanadeeds.com/subscribe/">Subscribe</a>
+  </div>
+
+  <div class="sponsor">
+    <div class="eyebrow">Sponsor</div>
+    <div class="row">
+      <img class="cover" src="assets/book-cover.jpg" alt="Guyana Transport book cover, by Desmond Fredericks">
+      <div>
+        <h3>Read the Book Behind This Site</h3>
+        <p><i>Guyana Transport — The Theft of Houses by Family Members in Guyana.</i> How the paper is filed, how the house is taken, and the eight checks that stop it. By Desmond Fredericks.</p>
+        <span class="btn">Coming Soon on Amazon</span>
+      </div>
+    </div>
   </div>
 
   <h2>The Book — <i>Guyana Transport</i></h2>
