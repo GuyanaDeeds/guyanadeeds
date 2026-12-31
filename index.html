@@ -66,7 +66,7 @@
   .bookcol{display:flex; flex-direction:column; align-items:stretch; gap:10px; flex:0 0 212px; width:212px;}
   .bookcol>img{margin-top:14px;}
   .bookcap{font-size:12.5px; font-style:italic; color:#5A6B7E; text-align:center; margin:2px 0 0; min-height:2.5em;}
-  .ribbon{display:flex; flex-wrap:wrap; gap:6px; margin-top:4px;}
+  .ribbon{display:flex; flex-wrap:nowrap; gap:6px; margin-top:4px;}
   .ribbon{flex-wrap:nowrap;}
   .ribbon button{flex:1 1 0; padding:0; border:2px solid #D8D2C0; background:#fff; cursor:pointer; line-height:0;}
   .ribbon button.active{border-color:#C9A227;}
@@ -97,6 +97,12 @@
   .ns-result{margin-top:14px; font-size:15.5px;}
   .ns-result ul{margin:8px 0 8px 20px;}
   .ns-pitch{background:#FBF8EC; border-left:3px solid var(--gold); padding:10px 14px; margin-top:12px; font-size:14.5px;}
+  .digest{background:#FBF8EC; border:1px solid var(--gold); padding:20px 22px; margin:24px 0 6px;}
+  .digest h2{margin-top:0;}
+  .dg-form{display:flex; gap:10px; margin-top:14px;}
+  .dg-form input[type=email]{flex:1; font:inherit; font-size:16px; padding:11px 13px; border:1px solid #9AA7B4; border-radius:3px;}
+  .dg-form .btn{margin:0; white-space:nowrap; border:none; cursor:pointer; font-size:16px;}
+  .dg-note{font-size:12.5px; color:var(--muted); margin-top:10px;}
 
   /* Phone layout — placed last so every rule wins over the base styles */
   @media(max-width:640px){
@@ -119,6 +125,7 @@
     .clock b{font-size:23px;}
     .ns-form{flex-direction:column;}
     .ns-form .btn{width:100%;}
+    .dg-form{flex-direction:column;}
   }
 </style>
 </head>
@@ -172,6 +179,18 @@
     </div>
     <p class="ns-cover">Free index now covers <b>50 issues</b>: Gazettes of Saturday, 3 January – 12 December 2026 · 5,422 notices · 2,488 family names. New issues join as their opposition windows close; issues older than 50 weeks drop off the free index.</p>
     <div class="ns-result" id="ns-result"></div>
+  </section>
+
+  <section class="digest">
+    <h2>The Guyana Deeds Digest — By Email</h2>
+    <p>One short email a month: the month's transports, mortgages and leases counted across all three
+    counties, the prescription petitions and probates, and the opposition deadlines that matter — plus
+    announcements, and a free copy of Vol. 1 · No. 1 of the Transport Report when it drops. Free, always.</p>
+    <form class="dg-form" action="https://buttondown.com/api/emails/embed-subscribe/guyanadeeds" method="post" target="popupwindow" onsubmit="window.open('https://buttondown.com/guyanadeeds','popupwindow')">
+      <input type="email" name="email" placeholder="Your email address" required>
+      <input class="btn" type="submit" value="Join the Digest">
+    </form>
+    <p class="dg-note">One email a month, plus the occasional announcement. Nothing else, ever. Unsubscribe anytime.</p>
   </section>
 
   <h2>The Transport Report</h2>
@@ -230,6 +249,7 @@
     <div class="bookcol">
       <img id="bookmain" src="assets/book-cover.jpg" alt="Guyana Transport book cover, by Desmond Fredericks">
       <p class="bookcap" id="bookcap">The cover of <i>Guyana Transport</i>.</p>
+      
       <div class="ribbon" id="ribbon">
         <button type="button" class="active" data-full="assets/book-cover.jpg" data-cap="The cover of <i>Guyana Transport</i>."><img src="assets/book-cover.jpg" alt="Front cover"></button>
         <button type="button" data-full="assets/page-contents.jpg" data-cap="The contents page."><img src="assets/page-contents-t.jpg" alt="Contents page"></button>
