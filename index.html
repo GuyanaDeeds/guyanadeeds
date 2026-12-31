@@ -78,6 +78,9 @@
   .clock b{display:block; font-size:31px; color:var(--navy); font-variant-numeric:tabular-nums;}
   .clock span{font-size:10.5px; letter-spacing:2px; text-transform:uppercase; color:var(--muted);}
   .deadline .closed{color:#8A6D1F; font-weight:bold; margin-top:12px;}
+  .headline{font-size:34px; line-height:1.15; color:var(--ink); text-align:center;
+            border-top:4px solid var(--ink); border-bottom:1px solid var(--ink);
+            padding:14px 6px 12px; margin:22px 0 14px;}
   .namesearch{background:#fff; border:1px solid #D8DDE3; padding:20px 22px; margin:24px 0 6px;}
   .namesearch h2{margin-top:0;}
   .ns-form{display:flex; gap:10px; margin-top:14px;}
@@ -101,6 +104,7 @@
     .totals b{font-size:27px;}
     .totals span{font-size:9.5px; letter-spacing:1.2px;}
     h2{font-size:21.5px;}
+    .headline{font-size:26px; padding:11px 2px 10px;}
     .btn{display:block; text-align:center;}
     footer{padding:14px 18px 20px;}
     .clock div{padding:0 11px;}
@@ -136,13 +140,17 @@
 <p class="totals-note">The last 50 closed issues, rolling weekly. The newest two weeks are not counted until their opposition windows close.</p>
 
 <main>
-  <h2>Somebody is always filing paper on somebody else's house</h2>
-  <p>In Guyana, title to land passes by <b>Transport</b> — a document advertised in the Official Gazette
+  <h2 class="headline">Somebody is always filing paper on somebody else's house.</h2>
+  <p><span id="newsdate" style="font-weight:bold;"></span> In Guyana, title to land passes by <b>Transport</b> — a document advertised in the Official Gazette
   before it is passed at the Deeds Registry. If your name, or your family's land, appears in that Gazette
   and nobody opposes in time, the paper becomes the truth. Most Guyanese abroad never see the Gazette at all.</p>
   <p><b>Guyana Deeds watches it for you.</b> Every week, the <i>Transport Report</i> reads the whole Gazette
   and reduces every notice to one line — who is giving, who is receiving, and what property — so a family in
   New York, Toronto or London can scan a week's filings in minutes and act while there is still time.</p>
+  <script>
+    document.getElementById('newsdate').textContent =
+      new Intl.DateTimeFormat('en-US', { timeZone: 'America/Guyana', weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }).format(new Date()) + ':';
+  </script>
 
 
   <section class="namesearch">
